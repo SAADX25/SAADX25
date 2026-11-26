@@ -14,7 +14,7 @@
 
 <div align="center">
 
-<h3>Computer Science Student from Jordan 🇯🇴</h3>
+<h3>Computer Science  from Jordan 🇯🇴</h3>
 
 <p>
   I build practical desktop and web applications with a focus on clean UI, useful tools, automation, and real-world software ideas.
