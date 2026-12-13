@@ -1,12 +1,18 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:0f172a,70:1e3a8a,100:38bdf8&height=240&section=header&text=SAADX25&fontSize=64&fontColor=ffffff&desc=Saad%20Rabadi%20%7C%20Computer%20Science%20Graduate&descSize=19&descAlignY=64&animation=fadeIn&fontAlignY=38" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:0f172a,70:1e3a8a,100:38bdf8&height=230&section=header&text=SAADX25&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=42" />
 
 <br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=850&lines=Computer+Science+Graduate+from+Jordan;Building+modern+desktop+apps+with+C%23+and+.NET;Developing+clean+web+apps+with+React+and+Node.js;Creating+AI-powered+tools+and+developer+utilities;Focused+on+clean+UI%2C+performance%2C+and+real-world+projects" alt="Typing SVG" />
 
 <br/>
+
+<a href="https://saadx.software/"><img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=googlechrome&logoColor=38bdf8" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/saad-rabadi-920139306"><img src="https://img.shields.io/badge/LinkedIn-1e3a8a?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://leetcode.com/u/SAADX25/"><img src="https://img.shields.io/badge/LeetCode-0f172a?style=for-the-badge&logo=leetcode&logoColor=38bdf8" alt="LeetCode" /></a>
+
+</div>
 
 <a href="https://saadx.software/">
   <img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=googlechrome&logoColor=38bdf8" alt="Portfolio" />
