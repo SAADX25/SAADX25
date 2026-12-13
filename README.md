@@ -14,18 +14,6 @@
 
 </div>
 
-<a href="https://saadx.software/">
-  <img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=googlechrome&logoColor=38bdf8" alt="Portfolio" />
-</a>
-<a href="https://www.linkedin.com/in/saad-rabadi-920139306">
-  <img src="https://img.shields.io/badge/LinkedIn-1e3a8a?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://leetcode.com/u/SAADX25/">
-  <img src="https://img.shields.io/badge/LeetCode-0f172a?style=for-the-badge&logo=leetcode&logoColor=38bdf8" alt="LeetCode" />
-</a>
-
-</div>
-
 ---
 
 <div align="center">
