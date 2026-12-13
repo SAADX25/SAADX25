@@ -1,56 +1,75 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:0f172a,70:1e3a8a,100:38bdf8&height=230&section=header&text=SAADX25&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=42" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:0f172a,70:1e3a8a,100:38bdf8&height=240&section=header&text=SAADX25&fontSize=64&fontColor=ffffff&desc=Saad%20Rabadi%20%7C%20Computer%20Science%20Graduate&descSize=19&descAlignY=64&animation=fadeIn&fontAlignY=38" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=850&lines=Building+modern+desktop+apps+with+C%23+and+.NET;Developing+clean+web+apps+with+React+and+Node.js;Creating+AI-powered+tools+and+developer+utilities;Focused+on+clean+UI%2C+performance%2C+and+real-world+projects;Computer+Science+Student+from+Jordan+%F0%9F%87%AF%F0%9F%87%B4" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=850&lines=Computer+Science+Graduate+from+Jordan;Building+modern+desktop+apps+with+C%23+and+.NET;Developing+clean+web+apps+with+React+and+Node.js;Creating+AI-powered+tools+and+developer+utilities;Focused+on+clean+UI%2C+performance%2C+and+real-world+projects" alt="Typing SVG" />
+
+<br/>
+
+<a href="https://saadx.software/">
+  <img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=googlechrome&logoColor=38bdf8" alt="Portfolio" />
+</a>
+<a href="https://www.linkedin.com/in/saad-rabadi-920139306">
+  <img src="https://img.shields.io/badge/LinkedIn-1e3a8a?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://leetcode.com/u/SAADX25/">
+  <img src="https://img.shields.io/badge/LeetCode-0f172a?style=for-the-badge&logo=leetcode&logoColor=38bdf8" alt="LeetCode" />
+</a>
 
 </div>
 
 ---
 
+<div align="center">
+
 ### 👨‍💻 About Me
 
-**Computer Science Graduate | Software Engineer based in Jordan**
+**B.Sc. in Computer Science | Full-Stack & Desktop Software Developer — Jordan**
 
-I build practical desktop and web applications with a focus on clean UI, developer tools, automation, and real-world software solutions.
+I design and build practical desktop and web applications with a focus on clean UI, automation, performance, and real-world software solutions.
+
+</div>
 
 <br/>
 
-<table>
+<table width="100%">
   <tr>
     <td align="center" width="50%">
       <h3>🖥️ Desktop Development</h3>
       <p>
-        <img src="https://img.shields.io/badge/C%23-1e40af?style=for-the-badge&logo=csharp&logoColor=white" />
-        <img src="https://img.shields.io/badge/.NET-2563eb?style=for-the-badge&logo=dotnet&logoColor=white" />
-        <img src="https://img.shields.io/badge/WPF-0ea5e9?style=for-the-badge&logo=windows&logoColor=white" />
-        <img src="https://img.shields.io/badge/Electron-0891b2?style=for-the-badge&logo=electron&logoColor=white" />
+        <img src="https://img.shields.io/badge/C%23-1e40af?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#" />
+        <img src="https://img.shields.io/badge/.NET-2563eb?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
+        <img src="https://img.shields.io/badge/WPF-0ea5e9?style=for-the-badge&logo=windows11&logoColor=white" alt="WPF" />
+        <img src="https://img.shields.io/badge/Electron-0891b2?style=for-the-badge&logo=electron&logoColor=white" alt="Electron" />
       </p>
     </td>
     <td align="center" width="50%">
       <h3>🌐 Web Development</h3>
       <p>
-        <img src="https://img.shields.io/badge/React-0284c7?style=for-the-badge&logo=react&logoColor=white" />
-        <img src="https://img.shields.io/badge/Vite-7c3aed?style=for-the-badge&logo=vite&logoColor=white" />
-        <img src="https://img.shields.io/badge/TypeScript-2563eb?style=for-the-badge&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/React-0284c7?style=for-the-badge&logo=react&logoColor=white" alt="React" />
+        <img src="https://img.shields.io/badge/Node.js-1e40af?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+        <img src="https://img.shields.io/badge/TypeScript-2563eb?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Vite-7c3aed?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
       </p>
     </td>
   </tr>
   <tr>
-    <td align="center">
-      <h3>🤖 AI Tools</h3>
+    <td align="center" width="50%">
+      <h3>🤖 AI & Automation</h3>
       <p>
-        <img src="https://img.shields.io/badge/Gemini%20API-2563eb?style=for-the-badge&logo=googlegemini&logoColor=white" />
-        <img src="https://img.shields.io/badge/Automation-0369a1?style=for-the-badge&logo=googlecloud&logoColor=white" />
+        <img src="https://img.shields.io/badge/Gemini%20API-2563eb?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini API" />
+        <img src="https://img.shields.io/badge/Automation-0369a1?style=for-the-badge&logo=githubactions&logoColor=white" alt="Automation" />
+        <img src="https://img.shields.io/badge/Socket.io-0f172a?style=for-the-badge&logo=socketdotio&logoColor=38bdf8" alt="Socket.io" />
       </p>
     </td>
-    <td align="center">
+    <td align="center" width="50%">
       <h3>🎨 UI / UX Focus</h3>
       <p>
-        <img src="https://img.shields.io/badge/Clean%20Layouts-0891b2?style=for-the-badge" />
-        <img src="https://img.shields.io/badge/Modern%20Design-0ea5e9?style=for-the-badge" />
+        <img src="https://img.shields.io/badge/Clean%20Layouts-0891b2?style=for-the-badge" alt="Clean Layouts" />
+        <img src="https://img.shields.io/badge/Modern%20Design-0ea5e9?style=for-the-badge" alt="Modern Design" />
+        <img src="https://img.shields.io/badge/Dark%20UI-1e3a8a?style=for-the-badge" alt="Dark UI" />
       </p>
     </td>
   </tr>
