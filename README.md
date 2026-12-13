@@ -10,15 +10,11 @@
 
 ---
 
-<h1 align="center">🧑‍💻 About Me</h1>
+### 👨‍💻 About Me
 
-<div align="center">
+**Computer Science Graduate | Software Engineer based in Jordan**
 
-<h3>Computer Science  from Jordan 🇯🇴</h3>
-
-<p>
-  I build practical desktop and web applications with a focus on clean UI, useful tools, automation, and real-world software ideas.
-</p>
+I build practical desktop and web applications with a focus on clean UI, developer tools, automation, and real-world software solutions.
 
 <br/>
 
